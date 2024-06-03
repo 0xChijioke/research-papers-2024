@@ -8,6 +8,8 @@ from matplotlib.patches import FancyArrowPatch
 import matplotlib.patheffects as path_effects
 from matplotlib.animation import FuncAnimation
 
+import utils.transport
+import utils.session
 plt.style.use('dark_background')
 
 # %%
